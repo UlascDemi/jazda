@@ -23,6 +23,7 @@
                     <ul class="nav-links" id="nav-links">
                         <li><a href="#home">Home</a></li>
                         <li><a href="#music">Muziek</a></li>
+                        <li><a href="#events">Optredens</a></li>
                         <li><a href="#about">Over ons</a></li>
                         <li><a href="#gallery">Galerij</a></li>
                         <li><a href="#contact">Contact</a></li>
@@ -82,6 +83,27 @@
                         width="100%" height="352" frameBorder="0" allowfullscreen=""
                         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                         loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" class="events">
+        <div class="container">
+            <div class="section-title">
+                <h2>Optredens</h2>
+            </div>
+            <div class="events-content">
+                <div class="events-group">
+                    <h3>Komende optredens</h3>
+                    <ul class="event-list" id="upcoming-events"></ul>
+                    <p class="events-empty" id="upcoming-empty">Er staan op dit moment geen optredens gepland.
+                        Volg ons op <a href="https://www.instagram.com/jazdaband/">Instagram</a> om als eerste
+                        te horen wanneer we weer spelen!</p>
+                </div>
+                <div class="events-group" id="past-events-group">
+                    <h3>Afgelopen optredens</h3>
+                    <ul class="event-list event-list-past" id="past-events"></ul>
                 </div>
             </div>
         </div>
@@ -176,6 +198,7 @@
         </div>
     </footer>
 
+    <script src="events.js"></script>
     <script src="script.js"></script>
 </body>
 
