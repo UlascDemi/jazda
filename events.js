@@ -42,4 +42,10 @@ const EVENTS = [
         infoLinks: { "Broos": "https://www.instagram.com/broos.deband/" }
         // link: "" — toevoegen zodra bekend
     },
+    {
+        date : "2025-05-17",
+        time : "20:00",
+        venue : "Kalemegdan",
+        city : "Amsterdam",
+    },
 ];
