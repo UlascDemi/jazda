@@ -47,5 +47,6 @@ const EVENTS = [
         time : "20:00",
         venue : "Kalemegdan",
         city : "Amsterdam",
+        info : "Debuut concert bij de buurt restaurant cafe Kalemegdan"
     },
 ];
