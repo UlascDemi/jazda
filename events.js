@@ -40,7 +40,7 @@ const EVENTS = [
         city: "Amsterdam",
         info: "Samen met de band Broos",
         infoLinks: { "Broos": "https://www.instagram.com/broos.deband/" }
-        // link: "" — toevoegen zodra bekend
+        link: "https://www.cinetol.nl/events/jazda-broos?fbclid=PAdGRleAWGf_ZleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTzS1IvHAO6MNPR_oZvCrCAch4uOj3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp4OB4x4w0UFf_Ubb8CyOhL3VWkZE2B-c6JC-2bWgSESl9ZgJgmDt5VlsGOxx_aem__2t21eiwr180ryHgSoZfhQ",
     },
     {
         date : "2025-05-17",
